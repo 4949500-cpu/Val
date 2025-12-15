@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Valentina ✨</title>
+<style>
+  :root{
+    --pink:#ff5fa2;
+    --lilac:#8b7cff;
+    --soft:#fff2f8;
+    --dark:#2b2b2b;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color:var(--dark);
+    background: linear-gradient(135deg, var(--soft), #f6f2ff);
+  }
+  header{
+    padding:64px 20px;
+    text-align:center;
+    background: linear-gradient(120deg, var(--pink), var(--lilac));
+    color:white;
+  }
+  header h1{
+    margin:0;
+    font-size:3rem;
+    letter-spacing:1px;
+  }
+  header p{
+    margin-top:10px;
+    font-size:1.2rem;
+    opacity:.95;
+  }
+  .badge{
+    display:inline-block;
+    margin-top:18px;
+    padding:8px 14px;
+    border-radius:999px;
+    background: rgba(255,255,255,.2);
+    backdrop-filter: blur(6px);
+    font-weight:600;
+  }
+  main{
+    max-width:1100px;
+    margin:auto;
+    padding:40px 20px 80px;
+  }
+  section{
+    margin-top:48px;
+    background:white;
+    border-radius:20px;
+    padding:28px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.06);
+  }
+  h2{
+    margin-top:0;
+    color:var(--pink);
+  }
+  .grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px,1fr));
+    gap:20px;
+  }
+  .card{
+    border-radius:16px;
+    padding:18px;
+    background: linear-gradient(180deg, #ffffff, #fff7fb);
+    border:1px solid #ffe1ef;
+  }
+  .card h3{margin-top:0}
+  .pill{
+    display:inline-block;
+    padding:6px 10px;
+    border-radius:999px;
+    background:#ffe1ef;
+    color:#b01857;
+    font-size:.85rem;
+    margin-right:6px;
+    margin-bottom:6px;
+  }
+  .cta{
+    margin-top:28px;
+    text-align:center;
+  }
+  .btn{
+    display:inline-block;
+    padding:12px 18px;
+    border-radius:12px;
+    background: linear-gradient(120deg, var(--pink), var(--lilac));
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+    box-shadow: 0 10px 24px rgba(139,124,255,.35);
+  }
+  footer{
+    text-align:center;
+    padding:28px 16px;
+    color:#666;
+  }
+  .sparkle{filter: drop-shadow(0 6px 18px rgba(255,95,162,.35));}
+</style>
+</head>
+<body>
+
+<header>
+  <h1 class="sparkle">Valentina ✨</h1>
+  <p>Creativa · Digital · Derecho</p>
+  <span class="badge">Super X • Estilo chava 💖</span>
+</header>
+
+<main>
+  <section>
+    <h2>Sobre mí</h2>
+    <p>
+      Soy Valentina, una estudiante apasionada por la tecnología, la creatividad y el Derecho.
+      Me gusta presentar ideas de forma clara, visual y profesional, combinando estilo con contenido.
+    </p>
+  </section>
+
+  <section>
+    <h2>Lo que sé hacer</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Presentaciones & Diseño</h3>
+        <span class="pill">Canva</span>
+        <span class="pill">PowerPoint</span>
+        <span class="pill">Infografías</span>
+        <p>Diseño visual atractivo para exposiciones, proyectos y portafolios.</p>
+      </div>
+      <div class="card">
+        <h3>Contenido Digital</h3>
+        <span class="pill">Video</span>
+        <span class="pill">Audio</span>
+        <span class="pill">Web</span>
+        <p>Creación de videos informativos, presentaciones con audio y páginas web.</p>
+      </div>
+      <div class="card">
+        <h3>Académico & Jurídico</h3>
+        <span class="pill">Formato APA</span>
+        <span class="pill">Redacción</span>
+        <span class="pill">Investigación</span>
+        <p>Documentos claros, bien estructurados y con estilo profesional.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Tecnología & Futuro</h2>
+    <p>
+      Me interesa la Inteligencia Artificial, la higiene digital y el uso responsable de las TICs
+      aplicadas a la formación jurídica y profesional.
+    </p>
+    <div class="cta">
+      <a class="btn" href="#">Contáctame</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  © 2025 Valentina — Hecho con estilo 💅✨
+</footer>
+
+</body>
+</html>
